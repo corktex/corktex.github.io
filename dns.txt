@@ -1,17 +1,17 @@
 doug.ns.cloudflare.com | corktex.com.		300	IN	MX	10 mx01.dondominio.com.
 doug.ns.cloudflare.com | corktex.com.		300	IN	TXT	"v=spf1 redirect=spf.dondominio.com"
-doug.ns.cloudflare.com | corktex.com.		60	IN	A	143.204.160.125
-doug.ns.cloudflare.com | corktex.com.		60	IN	A	143.204.160.73
-doug.ns.cloudflare.com | corktex.com.		60	IN	A	143.204.160.81
-doug.ns.cloudflare.com | corktex.com.		60	IN	A	143.204.160.83
-doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:20ef:3a00:5:3d4b:d840:93a1
-doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:20ef:6c00:5:3d4b:d840:93a1
-doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:20ef:8200:5:3d4b:d840:93a1
-doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:20ef:b200:5:3d4b:d840:93a1
-doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:20ef:b400:5:3d4b:d840:93a1
-doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:20ef:e400:5:3d4b:d840:93a1
-doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:20ef:ee00:5:3d4b:d840:93a1
-doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:20ef:f000:5:3d4b:d840:93a1
+doug.ns.cloudflare.com | corktex.com.		60	IN	A	18.238.132.107
+doug.ns.cloudflare.com | corktex.com.		60	IN	A	18.238.132.5
+doug.ns.cloudflare.com | corktex.com.		60	IN	A	18.238.132.86
+doug.ns.cloudflare.com | corktex.com.		60	IN	A	18.238.132.91
+doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:2466:3200:5:3d4b:d840:93a1
+doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:2466:3400:5:3d4b:d840:93a1
+doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:2466:5a00:5:3d4b:d840:93a1
+doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:2466:5e00:5:3d4b:d840:93a1
+doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:2466:8200:5:3d4b:d840:93a1
+doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:2466:8600:5:3d4b:d840:93a1
+doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:2466:e600:5:3d4b:d840:93a1
+doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:2466:f200:5:3d4b:d840:93a1
 doug.ns.cloudflare.com | corktex.com.		86400	IN	NS	doug.ns.cloudflare.com.
 doug.ns.cloudflare.com | corktex.com.		86400	IN	NS	elma.ns.cloudflare.com.
 doug.ns.cloudflare.com | dddk._domainkey.corktex.com. 300 IN	TXT	"v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDoxeZyUtdIcBO1KtEeEP0qldlkTHyFTqxd1JZvyOSaYD4mJZf156BS5AgmJgR4uXaBJRQGPPdbkMJzeG+dTOG24r1D8yMUTo89OHWU3qUI0Lo2U4jPNmwWZ9znQUYmptmp/l9PWO2V2sX8cStJ9ZyhxsSPzAg4X+quRzaVvqFONQIDAQAB"

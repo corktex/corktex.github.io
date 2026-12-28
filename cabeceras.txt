@@ -1,0 +1,16 @@
+HTTP/2 200 
+content-type: text/html
+content-length: 8658
+date: Mon, 21 Dec 2026 09:07:59 GMT
+cache-control: public, max-age=0, s-maxage=31536000
+server: AmazonS3
+accept-ranges: bytes
+etag: "d9edba3d31754932af5180343389f162"
+last-modified: Wed, 25 Feb 2026 13:58:54 GMT
+x-cache: Hit from cloudfront
+via: 1.1 732f1e9272346316b35b022eae938f1a.cloudfront.net (CloudFront)
+x-amz-cf-pop: DFW57-P4
+alt-svc: h3=":443"; ma=86400
+x-amz-cf-id: vZnaVbQ5r-B0dsVOFRrgmaV-sm-ztJttCTtSuK-4LfSs4AxvY0LCHw==
+age: 619693
+
