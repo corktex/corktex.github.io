@@ -1,0 +1,35 @@
+# Guarda una copia de la web antigua y comprueba el dominio
+name: Copia y comprobacion
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/copia.yml']
+permissions:
+  contents: write
+jobs:
+  copia:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get install -y -qq dnsutils > /dev/null
+          mkdir -p /tmp/c && cd /tmp/c
+          if curl -sL https://www.corktex.com/ | grep -qi 'innovative'; then
+            wget -q --mirror --page-requisites --no-parent --wait=0.2 https://www.corktex.com/en/index.html https://www.corktex.com/es/index.html || true
+          fi
+          for srv in doug.ns.cloudflare.com ns1.dondominio.com; do
+            for n in @ www webmail mail imap smtp pop pop3 ftp autoconfig autodiscover dev email bbdd dddk._domainkey s1._domainkey s2._domainkey _dmarc _autodiscover._tcp prueba-inexistente; do
+              h=corktex.com; [ "$n" = "@" ] || h=$n.corktex.com
+              for t in A AAAA CNAME MX TXT SRV NS CAA; do
+                dig +noall +answer +time=4 +tries=2 @$srv $h $t | sed "s/^/$srv | /"
+              done
+            done
+          done | sort -u > dns.txt
+          dig +short NS dondominio.com > ns-dondominio.txt
+      - run: |
+          git config user.name corktex
+          git config user.email corktex@users.noreply.github.com
+          git fetch origin copia-web-antigua && git checkout -B copia-web-antigua FETCH_HEAD || (git checkout --orphan copia-web-antigua && git rm -rfq .)
+          cp -r /tmp/c/. .
+          git add -A && (git diff --cached --quiet || git commit -qm "Copia de la web antigua y estado del dominio")
+          git push origin copia-web-antigua
