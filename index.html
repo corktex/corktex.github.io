@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CORKTEX · Suelo y pared con trama</title>
+<meta name="description" content="CORKTEX: pavimento tejido sobre corcho y revestimiento textil de pared. Estamos tejiendo nuestra nueva web.">
+<meta name="theme-color" content="#1F1D1A">
+<link rel="icon" href="icon.svg">
+<style>
+@font-face{font-family:Lora;src:url(fonts/lora.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Lora;src:url(fonts/lora-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+@font-face{font-family:Montserrat;src:url(fonts/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:#2B2925;color:#1F1D1A;font:17px/1.55 Montserrat,system-ui,sans-serif}
+a{color:inherit}
+main{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+#loom{position:absolute;inset:0;width:100%;height:100%;display:block}
+.pl{position:relative;z-index:1;background:#F3F0EA;width:min(720px,100%);margin:76px 0 clamp(20px,6vh,72px);padding:clamp(24px,4.4vh,48px) clamp(24px,4.4vw,72px);opacity:0;animation:a 1s .8s forwards}
+@keyframes a{to{opacity:1}}
+.lg{display:block;height:clamp(36px,3.6vw,50px);width:auto;margin:0 0 clamp(20px,3.4vh,40px) -6px}
+h1{font:400 clamp(38px,min(5vw,8.4vh),74px)/1.06 Lora,Georgia,serif;margin:0;text-wrap:balance}
+.l2{font:400 clamp(23px,2.4vw,35px)/1.2 Lora,Georgia,serif;margin:12px 0 0}
+.q{margin:20px 0 0;color:#55514B;max-width:52ch;text-wrap:pretty}
+.obra{display:flex;align-items:center;gap:16px;margin:clamp(24px,3.6vh,38px) 0 0;font:italic 400 clamp(19px,1.7vw,23px)/1.3 Lora,Georgia,serif;color:#3F584C}
+.obra b{display:block;font:500 clamp(20px,1.8vw,25px)/1.3 Lora,Georgia,serif;font-style:normal}.obra i{flex:0 0 72px;height:3px;background:#4F6B5E;transform-origin:left;animation:h 3.2s ease-in-out infinite}
+@keyframes h{0%{transform:scaleX(0)}55%,80%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+.ct{margin:clamp(20px,3vh,30px) 0 0;color:#55514B}
+.ct a{display:block;width:fit-content;color:#1F1D1A;font:400 clamp(23px,2.1vw,30px)/1.35 Lora,Georgia,serif;text-underline-offset:6px;text-decoration-thickness:1px}
+.pie{margin:clamp(22px,3.4vh,34px) 0 0;padding:16px 0 0;border-top:1px solid rgba(31,29,26,.2);font-size:14px;color:#55514B;display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.pie button{text-decoration:underline;text-underline-offset:4px;min-height:32px}
+nav{position:absolute;z-index:2;top:max(16px,env(safe-area-inset-top));right:16px;display:flex;background:#F3F0EA}
+nav button{min-width:44px;min-height:44px;font-weight:500;font-size:14px}
+nav button[aria-pressed=true]{background:#4F6B5E;color:#fff}
+:is(a,button):focus-visible{outline:2px solid #1F1D1A;outline-offset:3px}
+dialog{border:0;padding:clamp(24px,4vw,48px);max-width:min(680px,92vw);max-height:86svh;overflow:auto;background:#F3F0EA;color:#1F1D1A;font-size:16px}
+dialog::backdrop{background:rgba(20,19,17,.7)}dialog h2{font:400 30px/1.2 Lora,serif;margin:0 0 14px}dialog h2+*~h2{margin-top:28px}dialog p{margin:0 0 12px}
+dialog button{margin-top:12px;min-height:46px;padding:0 24px;background:#1F1D1A;color:#fff}
+@media(max-width:760px){.obra i{flex-basis:36px}.obra{gap:12px}.pl{margin:84px 0 0;padding-top:22px;padding-bottom:max(24px,env(safe-area-inset-bottom))}nav{right:0;left:0;top:0;justify-content:space-between}nav button{flex:1}}
+@media(prefers-reduced-motion:reduce){.pl{opacity:1;animation:none}.obra b{display:block;font:500 clamp(20px,1.8vw,25px)/1.3 Lora,Georgia,serif;font-style:normal}.obra i{animation:none}}
+</style></head><body>
+<main><canvas id="loom" aria-hidden="true"></canvas>
+<nav aria-label="Idioma"></nav>
+<section class="pl"><img class="lg" src="logo.svg" alt="CORKTEX">
+<h1 data-t="1"></h1><p class="l2" data-t="2"></p><p class="q" data-t="4"></p>
+<p class="obra"><i aria-hidden="true"></i><span data-t="3"></span></p>
+<p class="ct"><span data-t="5"></span><a href="mailto:comercial@corktex.com">comercial@corktex.com</a></p>
+<div class="pie"><span>Red Dot, Best of the Best 2016 · German Design Award, Winner 2018</span><button type="button" id="ab" data-t="6"></button></div>
+</section></main>
+<dialog id="dl" lang="es"><h2>Aviso legal</h2><p>Titular de esta web: CORKTEX, S.L. · CIF B66430729.<br>Domicilio social: Ronda Barceló, 79, esc. 1, 1.º 3.ª, 08302 Mataró (Barcelona).<br>Registro Mercantil de Barcelona, tomo 44753, folio 68, hoja B-465418.<br>Correo: comercial@corktex.com</p>
+<h2>Privacidad</h2><p>Esta página no tiene formularios y no usa cookies ni herramientas de analítica. Si nos escribes, CORKTEX, S.L. usará tus datos solo para contestarte. Puedes pedir el acceso, la rectificación o la supresión de tus datos en comercial@corktex.com y, si lo crees necesario, reclamar ante la Agencia Española de Protección de Datos.</p><button type="button" id="cb" data-t="7"></button></dialog>
+<script>
+const T={"es": ["Español", "El suelo tiene <em>trama</em>.", "Y la pared, <em>también</em>.", "<b>Próximamente, web renovada.</b> La estamos tejiendo.", "Pavimento tejido sobre corcho y revestimiento textil de pared.", "Mientras tanto, escríbenos", "Aviso legal y privacidad", "Cerrar"], "it": ["Italiano", "Il pavimento ha una <em>trama.</em>", "E <em>anche</em> la parete.", "<b>Prossimamente, il nuovo sito.</b> Lo stiamo tessendo.", "Pavimento tessuto su sughero.<br/>Rivestimento tessile per pareti.", "Nel frattempo, scrivici", "Note legali e privacy", "Chiudi"], "pt": ["Português", "O chão tem <em>trama.</em>", "E a parede, <em>também.</em>", "<b>Brevemente, novo site.</b> Estamos a tecê-lo.", "Pavimento tecido sobre cortiça.<br/>Revestimento têxtil de parede.", "Entretanto, escreva-nos", "Aviso legal e privacidade", "Fechar"], "en": ["English", "Floors with <em>texture.</em>", "Walls, <em>too.</em>", "<b>New website coming soon.</b> We are weaving it.", "Woven flooring on cork.<br/>Textile wallcovering.", "In the meantime, write to us", "Legal notice and privacy", "Close"], "fr": ["Français", "Le sol a sa <em>trame.</em>", "Et le mur, <em>aussi.</em>", "<b>Bientôt, notre nouveau site.</b> Nous le tissons.", "Sol tissé sur liège.<br/>Revêtement mural textile.", "En attendant, écrivez-nous", "Mentions légales et confidentialité", "Fermer"], "de": ["Deutsch", "Der Boden hat <em>Struktur.</em>", "Und die Wand <em>auch.</em>", "<b>In Kürze: unsere neue Website.</b> Wir weben noch daran.", "Gewebter Bodenbelag auf Kork.<br/>Textiler Wandbelag.", "Schreiben Sie uns in der Zwischenzeit", "Impressum und Datenschutz", "Schließen"]},$=s=>document.querySelector(s),nav=$('nav');
+function idioma(l){document.documentElement.lang=l;document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=T[l][e.dataset.t]);nav.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l))}
+nav.innerHTML=Object.keys(T).map(l=>`<button type="button" data-l="${l}" lang="${l}" aria-label="${T[l][0]}">${l.toUpperCase()}</button>`).join('');
+nav.onclick=e=>{const b=e.target.closest('button');if(b)idioma(b.dataset.l)};
+const n=(navigator.language||'es').slice(0,2);idioma(T[n]?n:['ca','gl','eu'].includes(n)?'es':'en');
+$('#ab').onclick=()=>$('#dl').showModal();$('#cb').onclick=()=>$('#dl').close();$('#dl').onclick=e=>{if(e.target===$('#dl'))$('#dl').close()};
+// el telar: teje la pantalla hilo a hilo y se mueve con el ratón
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,cv=$('#loom'),c=cv.getContext('2d');
+const UR=["#837A6B","#9A9793","#726860","#585455","#A9A39D"],TR=["#ACA9A4","#918B85","#838385","#A0A0A0","#D9CFBD","#575659"];
+let W,H,P,cols,rows,G,px=-1e4,py=-1e4,t0=performance.now(),last=0;
+const r=(i,s)=>{const x=Math.sin(i*127.1+s*311.7)*43758.5453;return x-Math.floor(x)};
+function size(){const d=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0);P=W<700?18:24;cols=Math.ceil(W/P)+1;rows=Math.ceil(H/P)+1;G=W<700?4:Math.round(rows*.2)}
+const bend=(x,y)=>{const q=(x-px)**2+(y-py)**2;return q>102400?0:11*Math.exp(-q/25600)};
+function draw(now){
+ if(!RM)requestAnimationFrame(draw);if(document.hidden||now-last<30)return;last=now;
+ const el=(now-t0)/1000,th=P*.62;c.clearRect(0,0,W,H);c.globalAlpha=.55;c.lineWidth=th*.9;
+ for(let i=0;i<cols;i++){c.strokeStyle=UR[Math.floor(r(i,1)*5)];const x=i*P+P/2;c.beginPath();c.moveTo(x,0);c.lineTo(x,H);c.stroke()}
+ c.globalAlpha=1;
+ for(let j=0;j<rows;j++){let p=RM?1:Math.min(1,Math.max(0,(el-j*2.6/rows)/.55));if(p<=0)continue;p=1-(1-p)**3;
+  const y=j*P+P/2,len=W*p,x0=j%2?W-len:0;
+  for(const[col,lw,dy]of[[j===G?'#4F8069':TR[Math.floor(r(j,2)*6)],th,0],['rgba(255,250,240,.16)',th*.28,-th*.2]]){c.strokeStyle=col;c.lineWidth=lw;c.beginPath();for(let x=x0;x<=x0+len+P/2;x+=P/2)c.lineTo(x,y+bend(x,y)+dy);c.stroke()}
+  for(let i=j%2;i<cols;i+=2){const x=i*P+P/2;if(x<x0||x>x0+len)continue;const b=y+bend(x,y)-P/2;
+   c.fillStyle='rgba(0,0,0,.28)';c.fillRect(x-th*.45-1,b,th*.9+2,P);c.fillStyle=UR[Math.floor(r(i,1)*5)];c.fillRect(x-th*.45,b,th*.9,P);c.fillStyle='rgba(255,250,240,.14)';c.fillRect(x-th*.33,b,th*.18,P)}}
+ const lx=((el*.08)%1.6-.3)*W,g=c.createLinearGradient(lx-W*.35,0,lx+W*.35,0);g.addColorStop(0,'rgba(255,240,215,0)');g.addColorStop(.5,'rgba(255,240,215,.1)');g.addColorStop(1,'rgba(255,240,215,0)');c.fillStyle=g;c.fillRect(0,0,W,H)}
+size();new ResizeObserver(()=>{size();if(RM){last=0;draw(1e6)}}).observe(cv);
+addEventListener('pointermove',e=>{px=e.clientX;py=e.clientY+scrollY});requestAnimationFrame(draw);
+</script></body></html>
