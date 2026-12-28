@@ -1,0 +1,2 @@
+ns2.dondominio.com.
+ns1.dondominio.com.

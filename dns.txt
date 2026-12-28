@@ -1,0 +1,55 @@
+doug.ns.cloudflare.com | corktex.com.		300	IN	MX	10 mx01.dondominio.com.
+doug.ns.cloudflare.com | corktex.com.		300	IN	TXT	"v=spf1 redirect=spf.dondominio.com"
+doug.ns.cloudflare.com | corktex.com.		60	IN	A	143.204.160.125
+doug.ns.cloudflare.com | corktex.com.		60	IN	A	143.204.160.73
+doug.ns.cloudflare.com | corktex.com.		60	IN	A	143.204.160.81
+doug.ns.cloudflare.com | corktex.com.		60	IN	A	143.204.160.83
+doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:20ef:3a00:5:3d4b:d840:93a1
+doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:20ef:6c00:5:3d4b:d840:93a1
+doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:20ef:8200:5:3d4b:d840:93a1
+doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:20ef:b200:5:3d4b:d840:93a1
+doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:20ef:b400:5:3d4b:d840:93a1
+doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:20ef:e400:5:3d4b:d840:93a1
+doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:20ef:ee00:5:3d4b:d840:93a1
+doug.ns.cloudflare.com | corktex.com.		60	IN	AAAA	2600:9000:20ef:f000:5:3d4b:d840:93a1
+doug.ns.cloudflare.com | corktex.com.		86400	IN	NS	doug.ns.cloudflare.com.
+doug.ns.cloudflare.com | corktex.com.		86400	IN	NS	elma.ns.cloudflare.com.
+doug.ns.cloudflare.com | dddk._domainkey.corktex.com. 300 IN	TXT	"v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDoxeZyUtdIcBO1KtEeEP0qldlkTHyFTqxd1JZvyOSaYD4mJZf156BS5AgmJgR4uXaBJRQGPPdbkMJzeG+dTOG24r1D8yMUTo89OHWU3qUI0Lo2U4jPNmwWZ9znQUYmptmp/l9PWO2V2sX8cStJ9ZyhxsSPzAg4X+quRzaVvqFONQIDAQAB"
+doug.ns.cloudflare.com | dev.corktex.com.	300	IN	A	104.21.20.173
+doug.ns.cloudflare.com | dev.corktex.com.	300	IN	A	172.67.193.66
+doug.ns.cloudflare.com | dev.corktex.com.	300	IN	AAAA	2606:4700:3030::ac43:c142
+doug.ns.cloudflare.com | dev.corktex.com.	300	IN	AAAA	2606:4700:3037::6815:14ad
+doug.ns.cloudflare.com | email.corktex.com.	300	IN	CNAME	u7295968.wl219.sendgrid.net.
+doug.ns.cloudflare.com | imap.corktex.com.	300	IN	CNAME	mailsrv5.dondominio.com.
+doug.ns.cloudflare.com | mail.corktex.com.	300	IN	CNAME	mailsrv5.dondominio.com.
+doug.ns.cloudflare.com | pop.corktex.com.	300	IN	CNAME	mailsrv5.dondominio.com.
+doug.ns.cloudflare.com | pop3.corktex.com.	300	IN	CNAME	mailsrv5.dondominio.com.
+doug.ns.cloudflare.com | s1._domainkey.corktex.com. 300	IN	CNAME	s1.domainkey.u7295968.wl219.sendgrid.net.
+doug.ns.cloudflare.com | s2._domainkey.corktex.com. 300	IN	CNAME	s2.domainkey.u7295968.wl219.sendgrid.net.
+doug.ns.cloudflare.com | smtp.corktex.com.	300	IN	CNAME	mailsrv5.dondominio.com.
+doug.ns.cloudflare.com | webmail.corktex.com.	300	IN	CNAME	webmail-05.dondominio.net.
+doug.ns.cloudflare.com | www.corktex.com.	300	IN	CNAME	d2r43ky7hoftk1.cloudfront.net.
+ns1.dondominio.com | _autodiscover._tcp.corktex.com.	60 IN	SRV	0 0 443 autodiscover.panel247.com.
+ns1.dondominio.com | _dmarc.corktex.com.	60	IN	CNAME	hostingsrv5.dondominio.com.
+ns1.dondominio.com | autoconfig.corktex.com.	60	IN	CNAME	autoconfig.panel247.com.
+ns1.dondominio.com | autodiscover.corktex.com. 60	IN	CNAME	autodiscover.panel247.com.
+ns1.dondominio.com | bbdd.corktex.com.	60	IN	CNAME	bbddsrv21.dondominio.com.
+ns1.dondominio.com | corktex.com.		60	IN	A	46.101.34.236
+ns1.dondominio.com | corktex.com.		60	IN	MX	10 mx01.dondominio.com.
+ns1.dondominio.com | corktex.com.		60	IN	NS	ns2.dondominio.com.
+ns1.dondominio.com | corktex.com.		60	IN	NS	ns4.dondominio.com.
+ns1.dondominio.com | corktex.com.		60	IN	TXT	"v=spf1 include:spf.dondominio.com"
+ns1.dondominio.com | dddk._domainkey.corktex.com. 60	IN	TXT	"v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDoxeZyUtdIcBO1KtEeEP0qldlkTHyFTqxd1JZvyOSaYD4mJZf156BS5AgmJgR4uXaBJRQGPPdbkMJzeG+dTOG24r1D8yMUTo89OHWU3qUI0Lo2U4jPNmwWZ9znQUYmptmp/l9PWO2V2sX8cStJ9ZyhxsSPzAg4X+quRzaVvqFONQIDAQAB"
+ns1.dondominio.com | dev.corktex.com.	60	IN	A	46.101.34.236
+ns1.dondominio.com | email.corktex.com.	60	IN	CNAME	u7295968.wl219.sendgrid.net.
+ns1.dondominio.com | ftp.corktex.com.	60	IN	CNAME	ftp-server-00.dondominio.net.
+ns1.dondominio.com | imap.corktex.com.	60	IN	CNAME	mailsrv5.dondominio.com.
+ns1.dondominio.com | mail.corktex.com.	60	IN	CNAME	mailsrv5.dondominio.com.
+ns1.dondominio.com | pop.corktex.com.	60	IN	CNAME	mailsrv5.dondominio.com.
+ns1.dondominio.com | pop3.corktex.com.	60	IN	CNAME	mailsrv5.dondominio.com.
+ns1.dondominio.com | prueba-inexistente.corktex.com.	60 IN	CNAME	hostingsrv5.dondominio.com.
+ns1.dondominio.com | s1._domainkey.corktex.com. 60	IN	CNAME	s1.domainkey.u7295968.wl219.sendgrid.net.
+ns1.dondominio.com | s2._domainkey.corktex.com. 60	IN	CNAME	s2.domainkey.u7295968.wl219.sendgrid.net.
+ns1.dondominio.com | smtp.corktex.com.	60	IN	CNAME	mailsrv5.dondominio.com.
+ns1.dondominio.com | webmail.corktex.com.	60	IN	CNAME	webmail-05.dondominio.net.
+ns1.dondominio.com | www.corktex.com.	60	IN	A	46.101.34.236
