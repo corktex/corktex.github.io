@@ -14,11 +14,9 @@ jobs:
       - run: |
           sudo apt-get install -y -qq dnsutils > /dev/null
           mkdir -p /tmp/c && cd /tmp/c
-          curl -sIL https://www.corktex.com/en/index.html > cabeceras.txt || true
-          if curl -sL https://www.corktex.com/en/index.html | grep -qi 'microban'; then
-            wget -nv --user-agent='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/130 Safari/537.36' --mirror --page-requisites --wait=0.2 https://www.corktex.com/en/index.html https://www.corktex.com/es/index.html https://www.corktex.com/en/product.html https://www.corktex.com/es/product.html > wget.txt 2>&1 || true
-          fi
-          for srv in doug.ns.cloudflare.com ns1.dondominio.com; do
+          curl -s --resolve www.corktex.com:80:185.199.108.153 http://www.corktex.com/ | head -5 > prueba-web.txt || true
+          dig +short NS corktex.com @1.1.1.1 > ns-corktex.txt; dig +trace +nodnssec NS corktex.com | grep '^corktex' > ns-registro.txt || true
+          for srv in doug.ns.cloudflare.com ns1.dondominio.com ns2.dondominio.com ns4.dondominio.com; do
             for n in @ www webmail mail imap smtp pop pop3 ftp autoconfig autodiscover dev email bbdd dddk._domainkey s1._domainkey s2._domainkey _dmarc _autodiscover._tcp prueba-inexistente; do
               h=corktex.com; [ "$n" = "@" ] || h=$n.corktex.com
               for t in A AAAA CNAME MX TXT SRV NS CAA; do
