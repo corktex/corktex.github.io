@@ -1,0 +1,2 @@
+doug.ns.cloudflare.com.
+elma.ns.cloudflare.com.

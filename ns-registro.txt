@@ -1,0 +1,4 @@
+corktex.com.		172800	IN	NS	doug.ns.cloudflare.com.
+corktex.com.		172800	IN	NS	elma.ns.cloudflare.com.
+corktex.com.		86400	IN	NS	doug.ns.cloudflare.com.
+corktex.com.		86400	IN	NS	elma.ns.cloudflare.com.

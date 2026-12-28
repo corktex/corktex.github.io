@@ -1,0 +1,5 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CORKTEX · Suelo y pared con trama</title>
+<meta name="description" content="CORKTEX: pavimento tejido sobre corcho y revestimiento textil de pared. Estamos tejiendo nuestra nueva web.">
+<meta name="theme-color" content="#1F1D1A">
